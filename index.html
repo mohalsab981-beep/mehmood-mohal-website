@@ -1,22 +1,235 @@
 
-function speak(text, lang = "en-US") {
-  if (!window.speechSynthesis) {
-    alert("Your browser does not support voice.");
-    return;
-  }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Saman Ji ❤️</title>
 
-  window.speechSynthesis.cancel();
-
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = lang;
-  utterance.rate = 0.85;
-  utterance.pitch = 1;
-  utterance.volume = 1;
-
-  utterance.onstart = () => console.log("Voice started");
-  utterance.onerror = (event) => {
-    alert("Voice error: " + event.error);
-  };
-
-  window.speechSynthesis.speak(utterance);
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ text-align:center;
+ background:radial-gradient(circle at top,#541323,#160810,#050505);
+ overflow-x:hidden;
 }
+main{max-width:650px;margin:auto;padding:25px 16px}
+.screen{
+ min-height:95vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+}
+h1{
+ color:#ff5477;
+ font-size:clamp(38px,10vw,65px);
+ text-shadow:0 0 25px #ff3158;
+}
+h2{color:#ff9aae;font-size:30px}
+p{font-size:17px;line-height:1.8;color:#ffe8ed}
+.tag{letter-spacing:4px;color:#ffb0c0;font-size:12px}
+.heart{
+ font-size:85px;
+ animation:beat 1s infinite;
+}
+@keyframes beat{
+ 50%{transform:scale(1.2)}
+}
+button{
+ border:0;
+ border-radius:30px;
+ padding:15px 24px;
+ margin:9px;
+ background:linear-gradient(90deg,#bd123c,#ff5477);
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ box-shadow:0 5px 25px #ff315866;
+}
+button:active{transform:scale(.96)}
+.gift{
+ font-size:115px;
+ background:none;
+ box-shadow:none;
+ animation:bob 1.5s infinite;
+}
+@keyframes bob{
+ 50%{transform:translateY(-13px)}
+}
+.card{
+ width:100%;
+ background:#2b101c;
+ border:1px solid #ff6685;
+ border-radius:22px;
+ padding:22px;
+ margin:15px 0;
+ box-shadow:0 0 25px #ff315833;
+}
+.hidden{display:none!important}
+.urdu{
+ font-size:23px;
+ line-height:2;
+ direction:rtl;
+}
+.rose{font-size:45px}
+.heart-float{
+ position:fixed;
+ bottom:-30px;
+ color:#ff5278;
+ animation:up 8s linear infinite;
+ pointer-events:none;
+ z-index:-1;
+}
+@keyframes up{
+ to{transform:translateY(-110vh);opacity:0}
+}
+footer{color:#c98b98;font-size:12px;padding:20px}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<!-- Welcome -->
+<section class="screen" id="welcome">
+ <div class="tag">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+ <div class="heart">🖤❤️</div>
+ <h1>Happy Birthday<br>Saman Ji!</h1>
+ <p>Today is your special day. I have created a little surprise just for you. 🎂</p>
+
+ <button onclick="speakBirthday()">🔊 Hear Birthday Wishes</button>
+ <button onclick="openGift()">Open Your Surprise 🎁</button>
+</section>
+
+<!-- Birthday Gift -->
+<section class="screen hidden" id="birthday">
+ <div class="tag">YOUR SPECIAL SURPRISE</div>
+ <h2>For You, Saman! ❤️</h2>
+ <p>Tap the gift and discover your surprise.</p>
+
+ <button class="gift" id="gift" onclick="showWish()">🎁</button>
+
+ <div class="card hidden" id="wish">
+  <h2>Happy Birthday Saman Ji! 🎂</h2>
+  <p>
+  May your life always be filled with happiness,
+  beautiful memories, success and peace.
+  May all your good wishes come true.
+  </p>
+  <p>Keep smiling and keep shining! ❤️</p>
+  <div class="rose">🌹🎉🧸</div>
+  <button onclick="speakWish()">🔊 Listen to Wishes</button>
+  <button onclick="showProposal()">A Special Message 💌</button>
+ </div>
+</section>
+
+<!-- Proposal -->
+<section class="screen hidden" id="proposal">
+ <div class="tag">A MESSAGE FROM THE HEART</div>
+ <div class="rose">🌹</div>
+ <h2>Ek Khaas Baat, Saman Ji ❤️</h2>
+
+ <div class="card">
+  <p class="urdu">
+  سمن، آپ میرے لیے ایک خاص انسان ہیں۔
+  میں آپ کی بہت عزت کرتا ہوں اور آپ کے لیے میرے دل میں اچھے جذبات ہیں۔
+  </p>
+
+  <p class="urdu">
+  میں آپ سے ایک بات احترام کے ساتھ کہنا چاہتا ہوں:
+  کیا آپ مجھے بہتر جاننے کا موقع دینا پسند کریں گی؟
+  </p>
+
+  <p class="urdu">
+  آپ کا جواب جو بھی ہو، میں اس کی عزت کروں گا۔
+  آپ پر کسی قسم کا دباؤ نہیں ہے۔
+  </p>
+
+  <p class="urdu">
+  اللہ آپ کو ہمیشہ خوش رکھے۔ آمین۔ ❤️
+  </p>
+ </div>
+
+ <button onclick="speakProposal()">🔊 Listen to Message</button>
+ <button onclick="speakBirthday()">🎂 Birthday Wishes Again</button>
+ <p>With respect and best wishes. 🌹</p>
+</section>
+
+<footer>Made with love and respect ❤️</footer>
+
+</main>
+
+<script>
+
+// Voice function
+function speak(text,lang){
+ if(!('speechSynthesis' in window)){
+  alert("Voice is not supported in this browser.");
+  return;
+ }
+
+ window.speechSynthesis.cancel();
+
+ let speech=new SpeechSynthesisUtterance(text);
+ speech.lang=lang;
+ speech.rate=0.85;
+ speech.pitch=1;
+ speech.volume=1;
+
+ window.speechSynthesis.speak(speech);
+}
+
+// Birthday voice
+function speakBirthday(){
+ speak("Happy Birthday Saman Ji! Wishing you lots of happiness, love, success and beautiful memories. Have a wonderful day!","en-US");
+}
+
+function speakWish(){
+ speak("Happy Birthday Saman Ji! May your life always be filled with happiness, success and peace. Keep smiling and keep shining!","en-US");
+}
+
+// Show screens
+function openGift(){
+ document.getElementById("welcome").classList.add("hidden");
+ document.getElementById("birthday").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+function showWish(){
+ document.getElementById("wish").classList.remove("hidden");
+ document.getElementById("gift").textContent="💝";
+}
+
+// Proposal screen
+function showProposal(){
+ document.getElementById("birthday").classList.add("hidden");
+ document.getElementById("proposal").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+function speakProposal(){
+ speak("Saman, you are a special person. I respect you and have good feelings for you. Would you like to give me an opportunity to know you better? Whatever your answer is, I will respect your decision. May Allah always keep you happy.","en-US");
+}
+
+// Floating hearts
+for(let i=0;i<18;i++){
+ let h=document.createElement("div");
+ h.className="heart-float";
+ h.textContent="♥";
+ h.style.left=Math.random()*100+"%";
+ h.style.fontSize=(15+Math.random()*25)+"px";
+ h.style.animationDuration=(6+Math.random()*8)+"s";
+ h.style.animationDelay=Math.random()*8+"s";
+ document.body.appendChild(h);
+}
+
+</script>
+</body>
+</html>
+
