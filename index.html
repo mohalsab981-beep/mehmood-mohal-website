@@ -8,29 +8,38 @@
   *{ box-sizing:border-box; }
   body{
     margin:0; font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #ff2e63, #ff9a9e, #fecfef);
+    background: linear-gradient(45deg, #ff2e63, #7b2ff7, #ff9a9e, #ff2e63);
+    background-size: 300% 300%;
+    animation: bgMove 8s infinite;
     min-height:100vh; display:flex; justify-content:center; align-items:center;
-    text-align:center; overflow:hidden; padding:15px;
+    text-align:center; padding:15px;
   }
+  @keyframes bgMove{ 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
   .card{
-    background:white; padding:40px 25px; border-radius:30px;
-    box-shadow:0 15px 40px rgba(0,0,0,0.3);
-    width:100%; max-width:520px;
+    background: rgba(255,255,255,0.95); padding:30px 22px; border-radius:35px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    width:100%; max-width:540px; border: 4px solid #ff2e63;
   }
-  .heart{ font-size:70px; animation: beat 1s infinite; }
-  @keyframes beat{ 0%,100%{ transform:scale(1);} 50%{ transform:scale(1.25);} }
-  h1{ color:#ff2e63; font-size:34px; margin:10px 0; }
-  h2{ color:#222; font-size:25px; line-height:1.5; min-height:110px; margin:15px 0; }
-  p{ color:#888; font-size:16px; }
-  .progress{ background:#ffe1e8; height:10px; border-radius:20px; overflow:hidden; margin:15px 0; }
-  #bar{ background:#ff2e63; height:100%; width:0%; transition:0.4s; }
+  .my-pic{
+    width:170px; height:170px; object-fit:cover; border-radius:50%;
+    border:5px solid #ff2e63; box-shadow:0 0 25px #ff2e63;
+  }
+  .heart{ font-size:50px; animation: beat 1s infinite; margin-top:-10px; }
+  @keyframes beat{ 0%,100%{ transform:scale(1);} 50%{ transform:scale(1.3);} }
+  h1{ color:#ff2e63; font-size:36px; margin:8px 0; }
+  .name-tag{ background:#ff2e63; color:white; padding:5px 18px; border-radius:20px; font-size:15px; display:inline-block; }
+  h2{ color:#222; font-size:26px; line-height:1.5; min-height:110px; margin:15px 0; }
+  p{ color:#666; font-size:17px; line-height:1.6; }
+  .welcome-text{ font-size:19px; color:#444; line-height:1.7; }
+  .progress{ background:#ffe1e8; height:12px; border-radius:20px; overflow:hidden; margin:15px 0; }
+  #bar{ background:linear-gradient(90deg,#ff2e63,#7b2ff7); height:100%; width:0%; transition:0.4s; }
   .btns{ position:relative; height:160px; margin-top:15px; }
   button{
     padding:18px 45px; font-size:22px; border:none; border-radius:50px;
     cursor:pointer; font-weight:bold; transition:0.2s;
   }
-  #yesBtn{ background:#ff2e63; color:white; box-shadow:0 8px 20px rgba(255,46,99,0.4); }
-  #yesBtn:active{ transform:scale(0.95); }
+  #yesBtn, #startBtn{ background:linear-gradient(90deg,#ff2e63,#ff6b6b); color:white; box-shadow:0 8px 20px rgba(255,46,99,0.4); }
+  #yesBtn:active, #startBtn:active{ transform:scale(0.95); }
   #noBtn{ background:#eee; color:#333; position:absolute; left:58%; top:0; }
   .hidden{ display:none; }
   .final-text{ font-size:19px; color:#444; line-height:1.6; }
@@ -38,53 +47,79 @@
 </head>
 <body>
 
-<div class="card" id="mainCard">
+<!-- WELCOME CARD -->
+<div class="card" id="welcomeCard">
+  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
+  <div class="heart">❤️</div>
+  <h1>Welcome Saman! 🥰</h1>
+  <div class="name-tag">Mehmood Mohal ❤️ Saman</div>
+  <p class="welcome-text">
+    Assalam-o-Alaikum! ❤️<br><br>
+    Aaj maine Aapke liye kuch khaas banaya hai.<br>
+    Is me mere dil ki kuch baatein hain,<br>
+    jo main Aap se kehna chahta hun... 🥺<br><br>
+    <b>Bas thore se sawal hain,</b><br>
+    sach sach jawab dijiyega, please? 👉👈
+  </p>
+  <br>
+  <button id="startBtn" onclick="startQuestions()">Chalo Shuru Karein 💖</button>
+  <p style="font-size:14px; margin-top:15px;">Neeche wale button ko dabayen, kuch surprise hai 😜</p>
+</div>
+
+<!-- QUESTIONS CARD -->
+<div class="card hidden" id="mainCard">
+  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
   <div class="heart">❤️</div>
   <h1>Hey Saman!</h1>
+  <div class="name-tag">Mehmood Mohal ❤️ Saman</div>
   <div class="progress"><div id="bar"></div></div>
-  <h2 id="question">Main aik middle class family se hun, rich nahi hun, magar aapko khush rakh sakta hun... Kya aap mere saath rahogi?</h2>
-  <p>Mujhe sach sach batana 🥺👉👈</p>
+  <h2 id="question">Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️</h2>
+  <p>Mujhe sach sach batayen 🥺👉👈</p>
   <div class="btns">
     <button id="yesBtn" onclick="nextQuestion()">YES 😍</button>
     <button id="noBtn" onmouseover="moveNo()" onclick="moveNo()">NO 🙈</button>
   </div>
-  <p id="msg">No dabane ki koshish to kar ke dekho 😜</p>
+  <p id="msg">No dabane ki koshish to kar ke dekhen 😜</p>
 </div>
 
+<!-- FINAL CARD -->
 <div class="card hidden" id="finalCard">
+  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
   <div class="heart">💍❤️</div>
   <h1>Saman, I Love You!</h1>
-  <p class="final-text">Mujhe pata tha tum haan hi kahogi!<br><br>
+  <p class="final-text">Mujhe pata tha Aap haan hi kahengi!<br><br>
   Main rich nahi hun, par mera pyaar sacha hai.<br>
-  Main tumhe aise rakhunga ke sab larkiyan jalengi.<br>
+  Main Aapko aise rakhunga ke sab larkiyan jalengi.<br>
   <b>Mehmood Mohal ❤️ Saman - Forever</b></p>
   <br>
-  <button id="yesBtn" onclick="sendWhatsApp()">WhatsApp Pe Jawab Do 💬</button>
+  <button id="yesBtn" onclick="sendWhatsApp()">WhatsApp Pe Jawab Dein 💬</button>
 </div>
 
 <script>
   const questions = [
-    "Main aik middle class family se hun, rich nahi hun, magar aapko khush rakh sakta hun... Kya aap mere saath rahogi?",
-    "Kya aapko meri baatein achi lagti hain?",
-    "Kya aapko main acha lagta hun?",
-    "Main janta hun main itna pyara nahi hun... 🥺 Kya phir bhi aap mujhe pasand karti hain?",
-    "Main shayad duniya ka sab se handsome larka nahi hun, par mera dil sacha hai... Kya ye kafi hai?",
-    "Main wada karta hun, main tumhara hamesha khayal rakhunga, tumhe kabhi rone nahi dunga... Kya tum mujh pe bharosa karogi? ❤️",
-    "Main aapko aise rakhunga ke sab larkiyan jalengi... 🔥 Kya aap mere saath rehna chahogi?",
-    "Agar main kabhi gussa ho jaun to kya tum mujhe mana logi? 🥺",
-    "Kya aap meri zindagi ka hissa banengi?",
-    "Kya aap mere saath har dukh sukh me saath rahengi?",
-    "Kya aap mere saath zindagi guzarna chahengi?",
-    "Aakhri sawal... Kya aap mujh se shadi karengi? 💍"
+    "Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️",
+    "Kya Aapko main acha lagta hun?",
+    "Main wada karta hun, main Aapka hamesha khayal rakhunga, Aapko kabhi rone nahi dunga... Kya Aap mujh pe bharosa karengi? ❤️",
+    "Main Aapko aise rakhunga ke sab larkiyan jalengi... 🔥 Kya Aap mere saath rehna chahengi?",
+    "Agar main kabhi gussa ho jaun to kya Aap mujhe mana lengi? 🥺",
+    "Kya Aap meri zindagi ka hissa banengi?",
+    "Kya Aap mere saath har dukh sukh me saath rahengi?",
+    "Kya Aap mere saath zindagi guzarna chahengi?",
+    "Aakhri sawal... Kya Aap mujhe apni zindagi ka hissa banana pasand karengi? ❤️"
   ];
   let index = 0;
+
+  function startQuestions(){
+    document.getElementById("welcomeCard").classList.add("hidden");
+    document.getElementById("mainCard").classList.remove("hidden");
+  }
 
   function nextQuestion(){
     index++;
     document.getElementById("bar").style.width = (index / questions.length * 100) + "%";
     if(index < questions.length){
       document.getElementById("question").innerText = questions[index];
-      document.getElementById("msg").innerText = "Acha jawab de rahi ho Saman 😍";
+      document.getElementById("msg").innerText = "Acha jawab de rahi hain Saman 😍";
     } else {
       document.getElementById("mainCard").classList.add("hidden");
       document.getElementById("finalCard").classList.remove("hidden");
@@ -112,7 +147,7 @@
 
   function sendWhatsApp(){
     let number = "923254188823";
-    let text = "Haan Mehmood, tum rich nahi to kya hua, tumhara dil sacha hai. Main tumhare saath zindagi guzarna chahti hun ❤️";
+    let text = "Haan Mehmood . Main Aapke saath zindagi guzarna chahti hun ❤️";
     window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text));
   }
 </script>
