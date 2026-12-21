@@ -4,55 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Saman ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   *{ box-sizing:border-box; }
   body{
-    margin:0; font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(45deg, #ff2e63, #7b2ff7, #ff9a9e, #ff2e63);
-    background-size: 300% 300%;
-    animation: bgMove 8s infinite;
+    margin:0; font-family: 'Poppins', sans-serif;
+    background: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1080&q=80') center/cover no-repeat fixed;
     min-height:100vh; display:flex; justify-content:center; align-items:center;
-    text-align:center; padding:15px;
+    text-align:center; padding:15px; overflow-x:hidden;
   }
-  @keyframes bgMove{ 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+  body::before{
+    content:""; position:fixed; inset:0;
+    background: linear-gradient(45deg, rgba(255,46,99,0.55), rgba(123,47,247,0.55));
+    z-index:0;
+  }
+  .falling{ position:fixed; top:-40px; z-index:1; pointer-events:none; animation: fall linear forwards; }
+  @keyframes fall{ to{ transform: translateY(110vh) rotate(360deg); opacity:0.9; } }
   .card{
-    background: rgba(255,255,255,0.95); padding:30px 22px; border-radius:35px;
-    box-shadow:0 20px 50px rgba(0,0,0,0.4);
-    width:100%; max-width:540px; border: 4px solid #ff2e63;
+    position:relative; z-index:2;
+    background: rgba(255,255,255,0.97); padding:32px 24px; border-radius:35px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.5), 0 0 0 4px #ff2e63, 0 0 30px #ff2e63;
+    width:100%; max-width:540px;
   }
-  .my-pic{
-    width:170px; height:170px; object-fit:cover; border-radius:50%;
-    border:5px solid #ff2e63; box-shadow:0 0 25px #ff2e63;
-  }
-  .heart{ font-size:50px; animation: beat 1s infinite; margin-top:-10px; }
+  .heart{ font-size:70px; animation: beat 1s infinite; filter: drop-shadow(0 0 10px #ff2e63); }
   @keyframes beat{ 0%,100%{ transform:scale(1);} 50%{ transform:scale(1.3);} }
-  h1{ color:#ff2e63; font-size:36px; margin:8px 0; }
-  .name-tag{ background:#ff2e63; color:white; padding:5px 18px; border-radius:20px; font-size:15px; display:inline-block; }
-  h2{ color:#222; font-size:26px; line-height:1.5; min-height:110px; margin:15px 0; }
-  p{ color:#666; font-size:17px; line-height:1.6; }
-  .welcome-text{ font-size:19px; color:#444; line-height:1.7; }
-  .progress{ background:#ffe1e8; height:12px; border-radius:20px; overflow:hidden; margin:15px 0; }
-  #bar{ background:linear-gradient(90deg,#ff2e63,#7b2ff7); height:100%; width:0%; transition:0.4s; }
-  .btns{ position:relative; height:160px; margin-top:15px; }
-  button{
-    padding:18px 45px; font-size:22px; border:none; border-radius:50px;
-    cursor:pointer; font-weight:bold; transition:0.2s;
+  h1{
+    font-family: 'Great Vibes', cursive; font-size:58px; line-height:1.1; margin:5px 0;
+    background: linear-gradient(90deg, #ff2e63, #7b2ff7, #ff2e63);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-size:200% auto; animation: shine 3s linear infinite;
   }
-  #yesBtn, #startBtn{ background:linear-gradient(90deg,#ff2e63,#ff6b6b); color:white; box-shadow:0 8px 20px rgba(255,46,99,0.4); }
+  @keyframes shine{ to{ background-position:200% center; } }
+  .name-tag{
+    background:linear-gradient(90deg,#ff2e63,#7b2ff7); color:white;
+    padding:7px 20px; border-radius:20px; font-size:14px; font-weight:700;
+    letter-spacing:1px; text-transform:uppercase; display:inline-block;
+  }
+  h2{
+    font-family: 'Playfair Display', serif; font-size:28px; font-weight:900; line-height:1.5;
+    min-height:115px; margin:18px 0; color:#2b0a1a;
+  }
+  h2::first-letter{ font-size:42px; color:#ff2e63; }
+  p{ color:#666; font-size:17px; line-height:1.6; }
+  .welcome-text{ font-family: 'Playfair Display', serif; font-size:20px; color:#333; line-height:1.8; font-weight:700; }
+  .welcome-text b{ color:#ff2e63; font-size:21px; text-decoration: underline wavy #ff9a9e; }
+  .progress{ background:#ffe1e8; height:14px; border-radius:20px; overflow:hidden; margin:15px 0; }
+  #bar{ background:linear-gradient(90deg,#ff2e63,#7b2ff7,#ff2e63); background-size:200% auto; animation: shine 2s linear infinite; height:100%; width:0%; transition:0.4s; }
+  .btns{ position:relative; height:120px; margin-top:15px; }
+  button{ padding:18px 45px; font-size:22px; border:none; border-radius:50px; cursor:pointer; font-weight:bold; transition:0.2s; font-family:'Poppins', sans-serif; }
+  #yesBtn, #startBtn{ background:linear-gradient(90deg,#ff2e63,#ff6b6b); color:white; box-shadow:0 8px 20px rgba(255,46,99,0.5); }
   #yesBtn:active, #startBtn:active{ transform:scale(0.95); }
   #noBtn{ background:#eee; color:#333; position:absolute; left:58%; top:0; }
   .hidden{ display:none; }
-  .final-text{ font-size:19px; color:#444; line-height:1.6; }
+  .final-text{ font-family: 'Playfair Display', serif; font-size:21px; font-weight:700; color:#333; line-height:1.7; }
+  .final-text b{ font-family: 'Great Vibes', cursive; font-size:32px; font-weight:400; background: linear-gradient(90deg,#ff2e63,#7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  #reasonBox{
+    background:#fff0f3; border:2px dashed #ff2e63; border-radius:20px;
+    padding:15px; margin-top:10px;
+  }
+  #reasonBox h3{ color:#ff2e63; font-size:20px; margin:5px 0 10px; font-family:'Playfair Display', serif; }
+  .reason-btn{
+    padding:10px 15px; font-size:14px; margin:5px; border-radius:20px;
+    background:white; border:2px solid #ff2e63; color:#ff2e63;
+  }
+  .reason-btn:active, .reason-btn.selected{ background:#ff2e63; color:white; }
+  #customReason{
+    width:100%; padding:12px; border-radius:15px; border:2px solid #ffb3c2;
+    font-size:15px; font-family:'Poppins', sans-serif; margin-top:10px; outline:none;
+  }
+  #sendReasonBtn{
+    padding:13px 25px; font-size:16px; margin-top:12px; width:100%;
+    background:#25D366; color:white; box-shadow:0 5px 15px rgba(37,211,102,0.4);
+  }
 </style>
 </head>
 <body>
 
 <!-- WELCOME CARD -->
 <div class="card" id="welcomeCard">
-  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
   <div class="heart">❤️</div>
-  <h1>Welcome Saman! 🥰</h1>
-  <div class="name-tag">Mehmood Mohal ❤️ Saman</div>
+  <h1>Welcome Saman!</h1>
   <p class="welcome-text">
     Assalam-o-Alaikum! ❤️<br><br>
     Aaj maine Aapke liye kuch khaas banaya hai.<br>
@@ -68,36 +99,59 @@
 
 <!-- QUESTIONS CARD -->
 <div class="card hidden" id="mainCard">
-  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
   <div class="heart">❤️</div>
   <h1>Hey Saman!</h1>
-  <div class="name-tag">Mehmood Mohal ❤️ Saman</div>
+  <div class="name-tag">Mehmood ❤️ Saman</div>
   <div class="progress"><div id="bar"></div></div>
   <h2 id="question">Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️</h2>
   <p>Mujhe sach sach batayen 🥺👉👈</p>
   <div class="btns">
     <button id="yesBtn" onclick="nextQuestion()">YES 😍</button>
-    <button id="noBtn" onmouseover="moveNo()" onclick="moveNo()">NO 🙈</button>
+    <button id="noBtn" onmouseover="moveNo()" onclick="handleNo()">NO 🙈</button>
   </div>
   <p id="msg">No dabane ki koshish to kar ke dekhen 😜</p>
+
+  <!-- REASON BOX -->
+  <div id="reasonBox" class="hidden">
+    <h3>Arey! NO kyun? 🥺 Reason to bata dein</h3>
+    <button class="reason-btn" onclick="selectReason(this,'Abhi sochna hai')">Abhi sochna hai 🤔</button>
+    <button class="reason-btn" onclick="selectReason(this,'Mujhe waqt chahiye')">Mujhe waqt chahiye ⏳</button>
+    <button class="reason-btn" onclick="selectReason(this,'Main Aapko achi tarah nahi janti')">Main Aapko achi tarah nahi janti 🙈</button>
+    <input type="text" id="customReason" placeholder="Apni marzi se reason likhen... 🥺">
+    <button id="sendReasonBtn" onclick="sendReason()">Reason WhatsApp Pe Bhejen 💬</button>
+    <p style="font-size:13px; margin:8px 0 0;">Ya phir wapis YES daba dein 😍</p>
+  </div>
 </div>
 
 <!-- FINAL CARD -->
 <div class="card hidden" id="finalCard">
-  <img src="mehmood.jpg" class="my-pic" onerror="this.style.display='none'">
   <div class="heart">💍❤️</div>
   <h1>Saman, I Love You!</h1>
   <p class="final-text">Mujhe pata tha Aap haan hi kahengi!<br><br>
   Main rich nahi hun, par mera pyaar sacha hai.<br>
   Main Aapko aise rakhunga ke sab larkiyan jalengi.<br>
-  <b>Mehmood Mohal ❤️ Saman - Forever</b></p>
+  <b>Mehmood ❤️ Saman - Forever</b></p>
   <br>
   <button id="yesBtn" onclick="sendWhatsApp()">WhatsApp Pe Jawab Dein 💬</button>
 </div>
 
 <script>
+  const emojis = ["❤️","💖","💕","💘","💓","💞","🌹","✨","😍","💍"];
+  function createFalling(){
+    let e = document.createElement("div");
+    e.className = "falling";
+    e.innerText = emojis[Math.floor(Math.random()*emojis.length)];
+    e.style.left = Math.random()*100 + "vw";
+    e.style.fontSize = (20 + Math.random()*25) + "px";
+    e.style.animationDuration = (3 + Math.random()*4) + "s";
+    document.body.appendChild(e);
+    setTimeout(()=>{ e.remove(); }, 8000);
+  }
+  setInterval(createFalling, 350);
+
   const questions = [
     "Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️",
+    "Mujhe Coding ka C bhi nahi pata tha, magar Aapke liye ek poori website bana di... Kya Aapko pata hai Aap mere liye kitni khaas hain? ❤️",
     "Kya Aapko main acha lagta hun?",
     "Main wada karta hun, main Aapka hamesha khayal rakhunga, Aapko kabhi rone nahi dunga... Kya Aap mujh pe bharosa karengi? ❤️",
     "Main Aapko aise rakhunga ke sab larkiyan jalengi... 🔥 Kya Aap mere saath rehna chahengi?",
@@ -108,6 +162,7 @@
     "Aakhri sawal... Kya Aap mujhe apni zindagi ka hissa banana pasand karengi? ❤️"
   ];
   let index = 0;
+  let selectedReason = "";
 
   function startQuestions(){
     document.getElementById("welcomeCard").classList.add("hidden");
@@ -115,6 +170,11 @@
   }
 
   function nextQuestion(){
+    document.getElementById("reasonBox").classList.add("hidden");
+    document.getElementById("customReason").value = "";
+    selectedReason = "";
+    document.querySelectorAll(".reason-btn").forEach(b=>b.classList.remove("selected"));
+    document.getElementById("noBtn").style.transform = "translate(0px, 0px)";
     index++;
     document.getElementById("bar").style.width = (index / questions.length * 100) + "%";
     if(index < questions.length){
@@ -123,31 +183,46 @@
     } else {
       document.getElementById("mainCard").classList.add("hidden");
       document.getElementById("finalCard").classList.remove("hidden");
-      for(let i=0;i<50;i++){
-        let h = document.createElement("div");
-        h.innerText = ["❤️","💍","💖","✨"][Math.floor(Math.random()*4)];
-        h.style.position="fixed";
-        h.style.left = Math.random()*100 + "vw";
-        h.style.top = "-20px";
-        h.style.fontSize = "30px";
-        h.style.zIndex = "99";
-        document.body.appendChild(h);
-        h.animate([{transform:"translateY(0) rotate(0deg)"},{transform:"translateY(110vh) rotate(360deg)"}],{duration:2000+Math.random()*2000});
-      }
+      for(let i=0;i<60;i++){ createFalling(); }
     }
   }
 
   function moveNo(){
     let btn = document.getElementById("noBtn");
-    let x = Math.random()*220 - 110;
-    let y = Math.random()*90 - 20;
+    let x = Math.random()*180 - 90;
+    let y = Math.random()*70 - 10;
     btn.style.transform = `translate(${x}px, ${y}px)`;
-    document.getElementById("msg").innerText = "No to bhag gaya! Ab YES hi dabana parega 😂❤️";
+    document.getElementById("msg").innerText = "No to bhag raha hai! Pakar ke dekhen 😂";
+  }
+
+  function handleNo(){
+    document.getElementById("reasonBox").classList.remove("hidden");
+    document.getElementById("msg").innerText = "Acha acha, gussa nahi... reason to bata dein 🥺❤️";
+    document.getElementById("reasonBox").scrollIntoView({behavior:"smooth", block:"center"});
+  }
+
+  function selectReason(btn, text){
+    selectedReason = text;
+    document.querySelectorAll(".reason-btn").forEach(b=>b.classList.remove("selected"));
+    btn.classList.add("selected");
+  }
+
+  function sendReason(){
+    let custom = document.getElementById("customReason").value.trim();
+    let reason = custom ? custom : selectedReason;
+    if(!reason){
+      alert("Pehle koi reason to select karein ya likhen 🥺");
+      return;
+    }
+    let q = questions[index];
+    let number = "923254188823";
+    let text = "Saman ne NO dabaya 🥺\n\nSawal tha: " + q + "\n\nReason: " + reason + "\n\n- Saman ki website se";
+    window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text));
   }
 
   function sendWhatsApp(){
     let number = "923254188823";
-    let text = "Haan Mehmood . Main Aapke saath zindagi guzarna chahti hun ❤️";
+    let text = "Haan Mehmood. Main Aapke saath zindagi guzarna chahti hun ❤️";
     window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text));
   }
 </script>
