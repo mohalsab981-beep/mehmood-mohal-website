@@ -6,7 +6,7 @@
 <title>Happy Birthday, Sister ❤️</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
-:root{--red:#c9183a;--pink:#ffe8ef;--deep:#9f1239}
+:root{--red:#c9183a}
 *{box-sizing:border-box}
 body{margin:0;font-family:Poppins,sans-serif;color:#7d1830;background:radial-gradient(circle at top,#fff 0,#ffe8ef 55%,#ffd4e0 100%);min-height:100vh;overflow-x:hidden}
 button{border:0;cursor:pointer;font:inherit}
@@ -30,7 +30,6 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
 .album{width:min(100%,390px);height:430px;position:relative;margin:15px auto}
 .photo{position:absolute;inset:0;border:7px solid white;border-radius:24px;box-shadow:0 8px 24px #9f123933;background:linear-gradient(145deg,#ffc4d4,#fff1f5);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
-.photo .placeholder{font-size:6rem}
 .photo-caption{position:absolute;bottom:10px;background:#ffffffdf;padding:7px 15px;border-radius:20px;font-size:.85rem}
 .arrow{position:absolute;top:48%;width:38px;height:38px;border-radius:50%;background:white;color:var(--red);font-size:1.3rem;box-shadow:0 3px 12px #9f123944}
 .prev{left:-8px}.next{right:-8px}
@@ -54,7 +53,6 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
 <body>
 <div class="hearts" id="hearts"></div>
 <button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play Music</button>
-
 <section class="page active" id="pinPage">
  <div class="panel">
   <div class="heart">❤️</div>
@@ -71,17 +69,15 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
   <p class="small" id="pinMsg">Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉</p>
  </div>
 </section>
-
 <section class="page" id="albumPage">
  <p class="small">A LITTLE COLLECTION OF LOVE</p><h1>Beautiful Memories</h1>
  <h2>Swipe through our favourite moments 💗</h2>
  <div class="album">
-  <div class="photo" id="photo"><img src="1.jpg" alt="Birthday memory"><div class="photo-caption">My forever favourite person 💗</div></div>
+  <div class="photo" id="photo"><img src="1.jpg"><div class="photo-caption">My forever favourite person 💗</div></div>
   <button class="arrow prev" onclick="changePhoto(-1)">‹</button><button class="arrow next" onclick="changePhoto(1)">›</button>
  </div>
  <button class="btn" onclick="show('balloonPage')">Open Your Surprise 🎁</button>
 </section>
-
 <section class="page" id="balloonPage">
  <p class="small">A LITTLE GAME FOR YOU</p><h1>Pop the Balloons</h1><h2>Tap every balloon to pop it! 🎈</h2>
  <div class="balloons" id="balloons"></div>
@@ -89,7 +85,6 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
  <button class="btn" onclick="resetBalloons()">Start Again</button>
  <button class="btn" id="balloonNext" style="display:none" onclick="show('wishPage')">Next Surprise</button>
 </section>
-
 <section class="page" id="wishPage">
  <div class="panel">
   <div class="heart">🌹💗🌹</div><h1>Happy Birthday!</h1>
@@ -98,7 +93,6 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
  </div>
  <button class="btn" onclick="show('cakePage')">Let's Celebrate 🎂</button>
 </section>
-
 <section class="page" id="cakePage">
  <p class="small">MAKE A WISH AND BLOW THE CANDLES</p><h1>Let's Celebrate!</h1>
  <h2>Tap the button to blow out the candles ✨</h2>
@@ -107,30 +101,26 @@ h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
  <button class="btn" onclick="blowCandles()">Blow the Candles 🕯️</button>
  <button class="btn" id="poemBtn" style="display:none" onclick="show('poemPage')">Read Your Special Poetry 💌</button>
 </section>
-
 <section class="page" id="poemPage">
  <div class="panel">
   <h1>This Poetry Is For You</h1>
   <p class="small">— written from my heart —</p>
   <div class="poem">تمہاری مسکراہٹ ہمیشہ قائم رہے ❤️
-
 تمہارے ہر دن میں خوشیوں کے رنگ ہوں 🌸
-
 خدا کرے تمہاری ہر دعا قبول ہو،
 تمہاری زندگی محبت اور سکون سے بھرپور ہو۔ 💕
-
 سالگرہ مبارک ہو میری پیاری بہن! 🌹</div>
  </div>
  <button class="btn" onclick="show('pinPage')">Replay Surprise ❤️</button>
 </section>
-
 <script>
 const SECRET_PIN = "1610";
+const PHOTO_URL = "1.jpg";
 const photos = [
- {url:"1.jpg", caption:"My forever favourite person 💗"},
- {url:"1.jpg", caption:"Beautiful memories together 🌸"},
- {url:"1.jpg", caption:"Sisters by chance, friends by choice ❤️"},
- {url:"1.jpg", caption:"Always together 👭"}
+ {url:PHOTO_URL, caption:"My forever favourite person 💗"},
+ {url:PHOTO_URL, caption:"Beautiful memories together 🌸"},
+ {url:PHOTO_URL, caption:"Sisters by chance, friends by choice ❤️"},
+ {url:PHOTO_URL, caption:"Always together 👭"}
 ];
 let pin="",photoIndex=0;
 function press(n){if(pin.length>=4)return;pin+=n;updateDots();if(pin.length===4)setTimeout(checkPin,250)}
@@ -138,7 +128,7 @@ function updateDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classLi
 function clearPin(){pin=pin.slice(0,-1);updateDots();document.getElementById('pinMsg').innerHTML="Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉"}
 function checkPin(){if(pin===SECRET_PIN){document.getElementById('pinMsg').textContent="Welcome! ❤️";show('albumPage')}else{document.getElementById('pinMsg').innerHTML="Wrong PIN! Try again 💗<br>Hint: Tumhari Birthday Date 😉";pin="";updateDots()}}
 function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
-function changePhoto(dir){photoIndex=(photoIndex+dir+photos.length)%photos.length;const p=photos[photoIndex],box=document.getElementById('photo');box.innerHTML=(p.url?`<img src="${p.url}" alt="Birthday memory">`:'<div class="placeholder">👭💖</div>')+`<div class="photo-caption">${p.caption}</div>`}
+function changePhoto(dir){photoIndex=(photoIndex+dir+photos.length)%photos.length;const p=photos[photoIndex],box=document.getElementById('photo');box.innerHTML=`<img src="${p.url}"><div class="photo-caption">${p.caption}</div>`}
 let popped=0;
 function resetBalloons(){popped=0;const area=document.getElementById('balloons');area.innerHTML='';document.getElementById('balloonMsg').textContent='Pop all 8 balloons to reveal your wish 💕';document.getElementById('balloonNext').style.display='none';for(let i=0;i<8;i++){let b=document.createElement('div');b.className='balloon';b.onclick=()=>{if(b.classList.contains('popped'))return;b.classList.add('popped');popped++;if(popped===8){document.getElementById('balloonMsg').textContent='Yay! You did it! Your birthday wish is waiting! 💖';document.getElementById('balloonNext').style.display='inline-block'}};area.appendChild(b)}}
 resetBalloons();
