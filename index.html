@@ -1,230 +1,151 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Saman ❤️</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Happy Birthday, Sister ❤️</title>
 <style>
-  *{ box-sizing:border-box; }
-  body{
-    margin:0; font-family: 'Poppins', sans-serif;
-    background: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1080&q=80') center/cover no-repeat fixed;
-    min-height:100vh; display:flex; justify-content:center; align-items:center;
-    text-align:center; padding:15px; overflow-x:hidden;
-  }
-  body::before{
-    content:""; position:fixed; inset:0;
-    background: linear-gradient(45deg, rgba(255,46,99,0.55), rgba(123,47,247,0.55));
-    z-index:0;
-  }
-  .falling{ position:fixed; top:-40px; z-index:1; pointer-events:none; animation: fall linear forwards; }
-  @keyframes fall{ to{ transform: translateY(110vh) rotate(360deg); opacity:0.9; } }
-  .card{
-    position:relative; z-index:2;
-    background: rgba(255,255,255,0.97); padding:32px 24px; border-radius:35px;
-    box-shadow:0 20px 50px rgba(0,0,0,0.5), 0 0 0 4px #ff2e63, 0 0 30px #ff2e63;
-    width:100%; max-width:540px;
-  }
-  .heart{ font-size:70px; animation: beat 1s infinite; filter: drop-shadow(0 0 10px #ff2e63); }
-  @keyframes beat{ 0%,100%{ transform:scale(1);} 50%{ transform:scale(1.3);} }
-  h1{
-    font-family: 'Great Vibes', cursive; font-size:58px; line-height:1.1; margin:5px 0;
-    background: linear-gradient(90deg, #ff2e63, #7b2ff7, #ff2e63);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    background-size:200% auto; animation: shine 3s linear infinite;
-  }
-  @keyframes shine{ to{ background-position:200% center; } }
-  .name-tag{
-    background:linear-gradient(90deg,#ff2e63,#7b2ff7); color:white;
-    padding:7px 20px; border-radius:20px; font-size:14px; font-weight:700;
-    letter-spacing:1px; text-transform:uppercase; display:inline-block;
-  }
-  h2{
-    font-family: 'Playfair Display', serif; font-size:28px; font-weight:900; line-height:1.5;
-    min-height:115px; margin:18px 0; color:#2b0a1a;
-  }
-  h2::first-letter{ font-size:42px; color:#ff2e63; }
-  p{ color:#666; font-size:17px; line-height:1.6; }
-  .welcome-text{ font-family: 'Playfair Display', serif; font-size:20px; color:#333; line-height:1.8; font-weight:700; }
-  .welcome-text b{ color:#ff2e63; font-size:21px; text-decoration: underline wavy #ff9a9e; }
-  .progress{ background:#ffe1e8; height:14px; border-radius:20px; overflow:hidden; margin:15px 0; }
-  #bar{ background:linear-gradient(90deg,#ff2e63,#7b2ff7,#ff2e63); background-size:200% auto; animation: shine 2s linear infinite; height:100%; width:0%; transition:0.4s; }
-  .btns{ position:relative; height:120px; margin-top:15px; }
-  button{ padding:18px 45px; font-size:22px; border:none; border-radius:50px; cursor:pointer; font-weight:bold; transition:0.2s; font-family:'Poppins', sans-serif; }
-  #yesBtn, #startBtn{ background:linear-gradient(90deg,#ff2e63,#ff6b6b); color:white; box-shadow:0 8px 20px rgba(255,46,99,0.5); }
-  #yesBtn:active, #startBtn:active{ transform:scale(0.95); }
-  #noBtn{ background:#eee; color:#333; position:absolute; left:58%; top:0; }
-  .hidden{ display:none; }
-  .final-text{ font-family: 'Playfair Display', serif; font-size:21px; font-weight:700; color:#333; line-height:1.7; }
-  .final-text b{ font-family: 'Great Vibes', cursive; font-size:32px; font-weight:400; background: linear-gradient(90deg,#ff2e63,#7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-  #reasonBox{
-    background:#fff0f3; border:2px dashed #ff2e63; border-radius:20px;
-    padding:15px; margin-top:10px;
-  }
-  #reasonBox h3{ color:#ff2e63; font-size:20px; margin:5px 0 10px; font-family:'Playfair Display', serif; }
-  .reason-btn{
-    padding:10px 15px; font-size:14px; margin:5px; border-radius:20px;
-    background:white; border:2px solid #ff2e63; color:#ff2e63;
-  }
-  .reason-btn:active, .reason-btn.selected{ background:#ff2e63; color:white; }
-  #customReason{
-    width:100%; padding:12px; border-radius:15px; border:2px solid #ffb3c2;
-    font-size:15px; font-family:'Poppins', sans-serif; margin-top:10px; outline:none;
-  }
-  #sendReasonBtn{
-    padding:13px 25px; font-size:16px; margin-top:12px; width:100%;
-    background:#25D366; color:white; box-shadow:0 5px 15px rgba(37,211,102,0.4);
-  }
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+:root{--red:#c9183a;--pink:#ffe8ef;--deep:#9f1239}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,sans-serif;color:#7d1830;background:radial-gradient(circle at top,#fff 0,#ffe8ef 55%,#ffd4e0 100%);min-height:100vh;overflow-x:hidden}
+button{border:0;cursor:pointer;font:inherit}
+.page{display:none;min-height:100vh;padding:28px 18px 45px;max-width:520px;margin:auto;text-align:center;position:relative}
+.page.active{display:flex;flex-direction:column;align-items:center;justify-content:center;animation:fade .7s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1,.script{font-family:'Great Vibes',cursive;color:var(--red);font-weight:400}
+h1{font-size:clamp(2.8rem,11vw,4.3rem);line-height:1.1;margin:12px 0}
+h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
+.small{font-size:.8rem;color:#9f5367}
+.panel{width:min(100%,430px);padding:28px 22px;border:1px solid #f4b8c8;border-radius:24px;background:#ffffffd9;box-shadow:0 12px 35px #b51c3c20}
+.heart{font-size:2.4rem}
+.pin-dots{display:flex;justify-content:center;gap:12px;margin:18px}
+.dot{width:12px;height:12px;border:2px solid #d84b69;border-radius:50%}
+.dot.filled{background:var(--red)}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:270px;margin:20px auto}
+.key{height:54px;border-radius:50%;background:white;border:1px solid #f1b8c7;color:var(--red);font-size:1.1rem;box-shadow:0 4px 9px #9f12391a}
+.key:active,.btn:active{transform:scale(.96)}
+.btn{background:linear-gradient(135deg,#e83b5c,#b90f32);color:white;border-radius:30px;padding:13px 25px;box-shadow:0 7px 16px #bd1c3d33;font-weight:600;margin:10px}
+.music{position:fixed;z-index:5;right:14px;top:14px;border:1px solid var(--red);background:#fff;color:var(--red);border-radius:22px;padding:8px 13px;font-size:.78rem}
+.album{width:min(100%,390px);height:430px;position:relative;margin:15px auto}
+.photo{position:absolute;inset:0;border:7px solid white;border-radius:24px;box-shadow:0 8px 24px #9f123933;background:linear-gradient(145deg,#ffc4d4,#fff1f5);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .placeholder{font-size:6rem}
+.photo-caption{position:absolute;bottom:10px;background:#ffffffdf;padding:7px 15px;border-radius:20px;font-size:.85rem}
+.arrow{position:absolute;top:48%;width:38px;height:38px;border-radius:50%;background:white;color:var(--red);font-size:1.3rem;box-shadow:0 3px 12px #9f123944}
+.prev{left:-8px}.next{right:-8px}
+.balloons{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:25px 0}
+.balloon{width:72px;height:95px;border-radius:50% 50% 45% 45%;background:#f48da9;position:relative;box-shadow:inset -8px -5px 10px #a91d4933;animation:float 2.4s ease-in-out infinite;cursor:pointer}
+.balloon:nth-child(2n){background:#bd163b;animation-delay:.5s}.balloon:nth-child(3n){background:#ffb4c8;animation-delay:1s}
+.balloon:after{content:"";position:absolute;bottom:-7px;left:32px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:9px solid #d94c70}
+.balloon:before{content:"";position:absolute;top:90px;left:35px;height:70px;border-left:1px solid #b77a89}
+@keyframes float{50%{transform:translateY(-12px)}}
+.balloon.popped{visibility:hidden;transform:scale(1.8);transition:.2s}
+.cake{font-size:7rem;line-height:1.2;margin:15px}
+.wish{line-height:1.9;font-size:.94rem;text-align:left}
+.poem{white-space:pre-line;line-height:2;font-size:1rem;background:#fff9fb;border:1px solid #f4c3d0;border-radius:22px;padding:22px;margin:15px 0}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hearts span{position:absolute;bottom:-30px;animation:rise linear infinite;color:#ed6a8a;opacity:.5}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.page>*{z-index:1}
+@media(max-height:700px){.album{height:340px}}
 </style>
 </head>
 <body>
+<div class="hearts" id="hearts"></div>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play Music</button>
 
-<!-- WELCOME CARD -->
-<div class="card" id="welcomeCard">
+<section class="page active" id="pinPage">
+ <div class="panel">
   <div class="heart">❤️</div>
-  <h1>Welcome Saman!</h1>
-  <p class="welcome-text">
-    Assalam-o-Alaikum! ❤️<br><br>
-    Aaj maine Aapke liye kuch khaas banaya hai.<br>
-    Is me mere dil ki kuch baatein hain,<br>
-    jo main Aap se kehna chahta hun... 🥺<br><br>
-    <b>Bas thore se sawal hain,</b><br>
-    sach sach jawab dijiyega, please? 👉👈
-  </p>
-  <br>
-  <button id="startBtn" onclick="startQuestions()">Chalo Shuru Karein 💖</button>
-  <p style="font-size:14px; margin-top:15px;">Neeche wale button ko dabayen, kuch surprise hai 😜</p>
-</div>
-
-<!-- QUESTIONS CARD -->
-<div class="card hidden" id="mainCard">
-  <div class="heart">❤️</div>
-  <h1>Hey Saman!</h1>
-  <div class="name-tag">Mehmood ❤️ Saman</div>
-  <div class="progress"><div id="bar"></div></div>
-  <h2 id="question">Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️</h2>
-  <p>Mujhe sach sach batayen 🥺👉👈</p>
-  <div class="btns">
-    <button id="yesBtn" onclick="nextQuestion()">YES 😍</button>
-    <button id="noBtn" onmouseover="moveNo()" onclick="handleNo()">NO 🙈</button>
+  <p class="small" style="letter-spacing:4px">WELCOME TO</p>
+  <h1>My Sister's<br>Birthday</h1>
+  <p>Enter Secret Birthday PIN</p>
+  <div class="pin-dots" id="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+  <div class="keypad">
+   <button class="key" onclick="press(1)">1</button><button class="key" onclick="press(2)">2</button><button class="key" onclick="press(3)">3</button>
+   <button class="key" onclick="press(4)">4</button><button class="key" onclick="press(5)">5</button><button class="key" onclick="press(6)">6</button>
+   <button class="key" onclick="press(7)">7</button><button class="key" onclick="press(8)">8</button><button class="key" onclick="press(9)">9</button>
+   <button class="key" onclick="clearPin()">⌫</button><button class="key" onclick="press(0)">0</button><button class="key" onclick="checkPin()">✓</button>
   </div>
-  <p id="msg">No dabane ki koshish to kar ke dekhen 😜</p>
+  <p class="small" id="pinMsg">Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉</p>
+ </div>
+</section>
 
-  <!-- REASON BOX -->
-  <div id="reasonBox" class="hidden">
-    <h3>Arey! NO kyun? 🥺 Reason to bata dein</h3>
-    <button class="reason-btn" onclick="selectReason(this,'Abhi sochna hai')">Abhi sochna hai 🤔</button>
-    <button class="reason-btn" onclick="selectReason(this,'Mujhe waqt chahiye')">Mujhe waqt chahiye ⏳</button>
-    <button class="reason-btn" onclick="selectReason(this,'Main Aapko achi tarah nahi janti')">Main Aapko achi tarah nahi janti 🙈</button>
-    <input type="text" id="customReason" placeholder="Apni marzi se reason likhen... 🥺">
-    <button id="sendReasonBtn" onclick="sendReason()">Reason WhatsApp Pe Bhejen 💬</button>
-    <p style="font-size:13px; margin:8px 0 0;">Ya phir wapis YES daba dein 😍</p>
-  </div>
-</div>
+<section class="page" id="albumPage">
+ <p class="small">A LITTLE COLLECTION OF LOVE</p><h1>Beautiful Memories</h1>
+ <h2>Swipe through our favourite moments 💗</h2>
+ <div class="album">
+  <div class="photo" id="photo"><img src="1.jpg" alt="Birthday memory"><div class="photo-caption">My forever favourite person 💗</div></div>
+  <button class="arrow prev" onclick="changePhoto(-1)">‹</button><button class="arrow next" onclick="changePhoto(1)">›</button>
+ </div>
+ <button class="btn" onclick="show('balloonPage')">Open Your Surprise 🎁</button>
+</section>
 
-<!-- FINAL CARD -->
-<div class="card hidden" id="finalCard">
-  <div class="heart">💍❤️</div>
-  <h1>Saman, I Love You!</h1>
-  <p class="final-text">Mujhe pata tha Aap haan hi kahengi!<br><br>
-  Main rich nahi hun, par mera pyaar sacha hai.<br>
-  Main Aapko aise rakhunga ke sab larkiyan jalengi.<br>
-  <b>Mehmood ❤️ Saman - Forever</b></p>
-  <br>
-  <button id="yesBtn" onclick="sendWhatsApp()">WhatsApp Pe Jawab Dein 💬</button>
-</div>
+<section class="page" id="balloonPage">
+ <p class="small">A LITTLE GAME FOR YOU</p><h1>Pop the Balloons</h1><h2>Tap every balloon to pop it! 🎈</h2>
+ <div class="balloons" id="balloons"></div>
+ <p id="balloonMsg">Pop all 8 balloons to reveal your wish 💕</p>
+ <button class="btn" onclick="resetBalloons()">Start Again</button>
+ <button class="btn" id="balloonNext" style="display:none" onclick="show('wishPage')">Next Surprise</button>
+</section>
+
+<section class="page" id="wishPage">
+ <div class="panel">
+  <div class="heart">🌹💗🌹</div><h1>Happy Birthday!</h1>
+  <p class="wish">Happy Birthday to my sweetest sister! 🥰<br><br>May your life always be filled with happiness, love, laughter and endless blessings. Keep smiling and shining, because you deserve all the beautiful things in this world.<br><br>You are not just my sister, you are my best friend and a precious blessing. I love you so much! ❤️</p>
+  <p class="script" style="font-size:2rem">With lots of love ❤️</p>
+ </div>
+ <button class="btn" onclick="show('cakePage')">Let's Celebrate 🎂</button>
+</section>
+
+<section class="page" id="cakePage">
+ <p class="small">MAKE A WISH AND BLOW THE CANDLES</p><h1>Let's Celebrate!</h1>
+ <h2>Tap the button to blow out the candles ✨</h2>
+ <div class="cake" id="cake">🎂</div>
+ <p id="cakeMsg">Your special day deserves a thousand smiles!</p>
+ <button class="btn" onclick="blowCandles()">Blow the Candles 🕯️</button>
+ <button class="btn" id="poemBtn" style="display:none" onclick="show('poemPage')">Read Your Special Poetry 💌</button>
+</section>
+
+<section class="page" id="poemPage">
+ <div class="panel">
+  <h1>This Poetry Is For You</h1>
+  <p class="small">— written from my heart —</p>
+  <div class="poem">تمہاری مسکراہٹ ہمیشہ قائم رہے ❤️
+
+تمہارے ہر دن میں خوشیوں کے رنگ ہوں 🌸
+
+خدا کرے تمہاری ہر دعا قبول ہو،
+تمہاری زندگی محبت اور سکون سے بھرپور ہو۔ 💕
+
+سالگرہ مبارک ہو میری پیاری بہن! 🌹</div>
+ </div>
+ <button class="btn" onclick="show('pinPage')">Replay Surprise ❤️</button>
+</section>
 
 <script>
-  const emojis = ["❤️","💖","💕","💘","💓","💞","🌹","✨","😍","💍"];
-  function createFalling(){
-    let e = document.createElement("div");
-    e.className = "falling";
-    e.innerText = emojis[Math.floor(Math.random()*emojis.length)];
-    e.style.left = Math.random()*100 + "vw";
-    e.style.fontSize = (20 + Math.random()*25) + "px";
-    e.style.animationDuration = (3 + Math.random()*4) + "s";
-    document.body.appendChild(e);
-    setTimeout(()=>{ e.remove(); }, 8000);
-  }
-  setInterval(createFalling, 350);
-
-  const questions = [
-    "Jis din maine Aapko dekha, Aapki baatein suni, Aap mujhe bohat achi lagi... Kya Aap meri zindagi ka ek important insan banengi? ❤️",
-    "Mujhe Coding ka C bhi nahi pata tha, magar Aapke liye ek poori website bana di... Kya Aapko pata hai Aap mere liye kitni khaas hain? ❤️",
-    "Kya Aapko main acha lagta hun?",
-    "Main wada karta hun, main Aapka hamesha khayal rakhunga, Aapko kabhi rone nahi dunga... Kya Aap mujh pe bharosa karengi? ❤️",
-    "Main Aapko aise rakhunga ke sab larkiyan jalengi... 🔥 Kya Aap mere saath rehna chahengi?",
-    "Agar main kabhi gussa ho jaun to kya Aap mujhe mana lengi? 🥺",
-    "Kya Aap meri zindagi ka hissa banengi?",
-    "Kya Aap mere saath har dukh sukh me saath rahengi?",
-    "Kya Aap mere saath zindagi guzarna chahengi?",
-    "Aakhri sawal... Kya Aap mujhe apni zindagi ka hissa banana pasand karengi? ❤️"
-  ];
-  let index = 0;
-  let selectedReason = "";
-
-  function startQuestions(){
-    document.getElementById("welcomeCard").classList.add("hidden");
-    document.getElementById("mainCard").classList.remove("hidden");
-  }
-
-  function nextQuestion(){
-    document.getElementById("reasonBox").classList.add("hidden");
-    document.getElementById("customReason").value = "";
-    selectedReason = "";
-    document.querySelectorAll(".reason-btn").forEach(b=>b.classList.remove("selected"));
-    document.getElementById("noBtn").style.transform = "translate(0px, 0px)";
-    index++;
-    document.getElementById("bar").style.width = (index / questions.length * 100) + "%";
-    if(index < questions.length){
-      document.getElementById("question").innerText = questions[index];
-      document.getElementById("msg").innerText = "Acha jawab de rahi hain Saman 😍";
-    } else {
-      document.getElementById("mainCard").classList.add("hidden");
-      document.getElementById("finalCard").classList.remove("hidden");
-      for(let i=0;i<60;i++){ createFalling(); }
-    }
-  }
-
-  function moveNo(){
-    let btn = document.getElementById("noBtn");
-    let x = Math.random()*180 - 90;
-    let y = Math.random()*70 - 10;
-    btn.style.transform = `translate(${x}px, ${y}px)`;
-    document.getElementById("msg").innerText = "No to bhag raha hai! Pakar ke dekhen 😂";
-  }
-
-  function handleNo(){
-    document.getElementById("reasonBox").classList.remove("hidden");
-    document.getElementById("msg").innerText = "Acha acha, gussa nahi... reason to bata dein 🥺❤️";
-    document.getElementById("reasonBox").scrollIntoView({behavior:"smooth", block:"center"});
-  }
-
-  function selectReason(btn, text){
-    selectedReason = text;
-    document.querySelectorAll(".reason-btn").forEach(b=>b.classList.remove("selected"));
-    btn.classList.add("selected");
-  }
-
-  function sendReason(){
-    let custom = document.getElementById("customReason").value.trim();
-    let reason = custom ? custom : selectedReason;
-    if(!reason){
-      alert("Pehle koi reason to select karein ya likhen 🥺");
-      return;
-    }
-    let q = questions[index];
-    let number = "923254188823";
-    let text = "Saman ne NO dabaya 🥺\n\nSawal tha: " + q + "\n\nReason: " + reason + "\n\n- Saman ki website se";
-    window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text));
-  }
-
-  function sendWhatsApp(){
-    let number = "923254188823";
-    let text = "Haan Mehmood. Main Aapke saath zindagi guzarna chahti hun ❤️";
-    window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(text));
-  }
+const SECRET_PIN = "1610";
+const photos = [
+ {url:"1.jpg", caption:"My forever favourite person 💗"},
+ {url:"1.jpg", caption:"Beautiful memories together 🌸"},
+ {url:"1.jpg", caption:"Sisters by chance, friends by choice ❤️"},
+ {url:"1.jpg", caption:"Always together 👭"}
+];
+let pin="",photoIndex=0;
+function press(n){if(pin.length>=4)return;pin+=n;updateDots();if(pin.length===4)setTimeout(checkPin,250)}
+function updateDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('filled',i<pin.length))}
+function clearPin(){pin=pin.slice(0,-1);updateDots();document.getElementById('pinMsg').innerHTML="Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉"}
+function checkPin(){if(pin===SECRET_PIN){document.getElementById('pinMsg').textContent="Welcome! ❤️";show('albumPage')}else{document.getElementById('pinMsg').innerHTML="Wrong PIN! Try again 💗<br>Hint: Tumhari Birthday Date 😉";pin="";updateDots()}}
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function changePhoto(dir){photoIndex=(photoIndex+dir+photos.length)%photos.length;const p=photos[photoIndex],box=document.getElementById('photo');box.innerHTML=(p.url?`<img src="${p.url}" alt="Birthday memory">`:'<div class="placeholder">👭💖</div>')+`<div class="photo-caption">${p.caption}</div>`}
+let popped=0;
+function resetBalloons(){popped=0;const area=document.getElementById('balloons');area.innerHTML='';document.getElementById('balloonMsg').textContent='Pop all 8 balloons to reveal your wish 💕';document.getElementById('balloonNext').style.display='none';for(let i=0;i<8;i++){let b=document.createElement('div');b.className='balloon';b.onclick=()=>{if(b.classList.contains('popped'))return;b.classList.add('popped');popped++;if(popped===8){document.getElementById('balloonMsg').textContent='Yay! You did it! Your birthday wish is waiting! 💖';document.getElementById('balloonNext').style.display='inline-block'}};area.appendChild(b)}}
+resetBalloons();
+function blowCandles(){document.getElementById('cake').textContent='🍰';document.getElementById('cakeMsg').textContent='Wish made! May all your dreams come true! ✨';document.getElementById('poemBtn').style.display='inline-block'}
+let musicOn=false,audioCtx,osc;
+function toggleMusic(){const btn=document.getElementById('musicBtn');if(!musicOn){try{audioCtx=new(window.AudioContext||window.webkitAudioContext)();osc=audioCtx.createOscillator();let gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=523.25;gain.gain.value=.025;osc.connect(gain);gain.connect(audioCtx.destination);osc.start();musicOn=true;btn.textContent='♫ Pause Music'}catch(e){btn.textContent='Music unavailable'}}else{if(osc)osc.stop();if(audioCtx)audioCtx.close();musicOn=false;btn.textContent='♫ Play Music'}}
+for(let i=0;i<24;i++){let s=document.createElement('span');s.textContent=Math.random()>.5?'♥':'♡';s.style.left=Math.random()*100+'%';s.style.animationDuration=(7+Math.random()*9)+'s';s.style.animationDelay=(-Math.random()*12)+'s';s.style.fontSize=(12+Math.random()*20)+'px';document.getElementById('hearts').appendChild(s)}
 </script>
 </body>
 </html>
