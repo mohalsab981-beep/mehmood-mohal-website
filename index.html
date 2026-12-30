@@ -4,100 +4,67 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy New Year 2027 - Miss Nabila</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Georgia,serif;
- background:linear-gradient(135deg,#170d35,#61245d,#e77b9c);
- color:white;
- text-align:center;
- min-height:100vh;
-}
-.page{
- display:none;
- min-height:100vh;
- padding:25px 18px;
- flex-direction:column;
- justify-content:center;
- align-items:center;
- animation:fade 1s;
-}
+body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#170d35,#61245d,#e77b9c);color:white;text-align:center;min-height:100vh}
+.page{display:none;min-height:100vh;padding:25px 18px;flex-direction:column;justify-content:center;align-items:center;animation:fade 1s}
 .page.active{display:flex}
-@keyframes fade{
- from{opacity:0;transform:translateY(20px)}
- to{opacity:1;transform:translateY(0)}
-}
-h1{font-size:32px;color:#ffd5e4}
-p{line-height:1.8}
-.card{
- background:#ffffff18;
- border:1px solid #ffffff55;
- backdrop-filter:blur(10px);
- border-radius:22px;
- padding:25px;
- width:100%;
- max-width:350px;
- margin:12px auto;
- box-shadow:0 8px 30px #0003;
-}
-button{
- background:#ff78a8;
- color:white;
- border:0;
- border-radius:30px;
- padding:14px 25px;
- font-size:16px;
- margin:12px;
- cursor:pointer;
-}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+h1{font-family:'Playfair Display',serif;font-size:36px;color:#ffd5e4;letter-spacing:1px}
+h2{font-family:'Playfair Display',serif;letter-spacing:0.5px}
+.stylish{font-family:'Great Vibes',cursive;font-size:48px;color:#ffe3f0;line-height:1.2}
+p{line-height:1.8;font-size:16px}
+.card{background:#ffffff18;border:1px solid #ffffff55;backdrop-filter:blur(10px);border-radius:22px;padding:25px;width:100%;max-width:350px;margin:12px auto;box-shadow:0 8px 30px #0003;cursor:pointer}
+button{background:#ff78a8;color:white;border:0;border-radius:30px;padding:14px 25px;font-size:16px;font-family:'Poppins',sans-serif;font-weight:600;margin:12px;cursor:pointer;box-shadow:0 5px 15px #0003}
 .emoji{font-size:75px}
 .balloon{font-size:48px;cursor:pointer;margin:10px}
 .gift{font-size:100px;cursor:pointer}
-.my-pic{
- width:160px;
- height:160px;
- object-fit:cover;
- object-position:top;
- border-radius:50%;
- border:4px solid #ffd5e4;
- box-shadow:0 0 25px #ff78a8;
- margin-bottom:10px;
+/* MEHMOOD LOGO - CODE SE BANA HUA */
+.logo{
+ width:160px;height:160px;border-radius:50%;
+ background:linear-gradient(135deg,#ff78a8,#7c3aed,#170d35);
+ border:4px solid #ffd5e4;box-shadow:0 0 30px #ff78a8;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;margin-bottom:12px;
 }
-.my-pic-small{
- width:110px;
- height:110px;
- object-fit:cover;
- object-position:top;
- border-radius:50%;
- border:3px solid white;
- margin-bottom:5px;
+.logo span:first-child{font-family:'Playfair Display',serif;font-size:70px;font-weight:800;line-height:1;color:white;text-shadow:0 3px 10px #0005}
+.logo span:last-child{font-family:'Poppins',sans-serif;font-size:13px;font-weight:800;letter-spacing:4px;color:#ffd5e4;margin-top:2px}
+.logo-small{
+ width:110px;height:110px;border-radius:50%;
+ background:linear-gradient(135deg,#ff78a8,#7c3aed,#170d35);
+ border:3px solid white;box-shadow:0 0 20px #ff78a8;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0 auto 8px;
 }
-.confetti{
- position:fixed;
- bottom:-30px;
- animation:up 4s linear forwards;
- pointer-events:none;
-}
-@keyframes up{
- to{transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
+.logo-small span:first-child{font-family:'Playfair Display',serif;font-size:48px;font-weight:800;line-height:1;color:white}
+.logo-small span:last-child{font-family:'Poppins',sans-serif;font-size:9px;font-weight:800;letter-spacing:3px;color:#ffd5e4}
+.confetti{position:fixed;bottom:-30px;animation:up 4s linear forwards;pointer-events:none;z-index:999}
+@keyframes up{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+#popup{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:1000;justify-content:center;align-items:center;padding:20px}
+#popupBox{background:white;color:#333;border-radius:22px;padding:30px 20px;max-width:320px;width:100%;text-align:center}
+#popupBox h2{color:#d63384}
+#popupBox p{font-size:18px}
+#noBtn{position:relative;transition:all 0.3s;background:#666}
+#teddy{display:none;font-size:90px;animation:cry 0.6s infinite alternate}
+@keyframes cry{from{transform:translateX(-8px) rotate(-5deg)}to{transform:translateX(8px) rotate(5deg)}}
+#noMsg{display:none;color:#ffe3f0;font-weight:700;margin-top:10px;font-size:18px}
+#yesMsg{display:none}
+.yesBtn{background:#22c55e !important;font-size:18px !important;padding:16px 30px !important}
 </style>
 </head>
 <body>
 
 <section class="page active" id="p1">
- <img src="pic.jpg" class="my-pic">
+ <div class="logo"><span>M</span><span>MEHMOOD</span></div>
  <div class="emoji">🎉✨🎉</div>
- <h1>A Special Surprise!</h1>
- <h2>Miss Nabila 🌸</h2>
+ <div class="stylish">A Special Surprise!</div>
+ <h1>Miss Nabila 🌸</h1>
  <p>A beautiful New Year surprise is waiting for you!</p>
  <button onclick="start()">Open Your Surprise ✨</button>
 </section>
 
 <section class="page" id="p2">
  <div class="emoji">🎆</div>
- <h1>Happy New Year 2027!</h1>
+ <div class="stylish">Happy New Year 2027!</div>
  <h2 id="count">5</h2>
  <p>A new year, new hopes and beautiful memories!</p>
  <button onclick="show(3)">Continue ➡️</button>
@@ -119,22 +86,22 @@ button{
 
 <section class="page" id="p4">
  <h1>Choose Your Special Card 💌</h1>
+ <p>Kisi bhi card pe tap karo, wo khul jayega</p>
  <div class="card" onclick="message(1)">
   <div class="emoji">🌸</div>
   <h2>Happiness</h2>
-  <p>Open this card</p>
+  <p>Tap to open</p>
  </div>
  <div class="card" onclick="message(2)">
   <div class="emoji">🙏</div>
   <h2>Blessings</h2>
-  <p>Open this card</p>
+  <p>Tap to open</p>
  </div>
  <div class="card" onclick="message(3)">
   <div class="emoji">✨</div>
   <h2>Success</h2>
-  <p>Open this card</p>
+  <p>Tap to open</p>
  </div>
- <p id="cardMessage"></p>
  <button id="next4" style="display:none" onclick="show(5)">Continue 🎁</button>
 </section>
 
@@ -147,76 +114,124 @@ button{
 </section>
 
 <section class="page" id="p6">
- <img src="pic.jpg" class="my-pic-small">
+ <div class="logo-small"><span>M</span><span>MEHMOOD</span></div>
  <div class="emoji">🌹🌸🌹</div>
- <h1>Happy New Year 2027! 🎊</h1>
+ <div class="stylish">Happy New Year 2027!</div>
  <div class="card">
   <h2>Miss Nabila 🌷</h2>
-  <p>
-   May this New Year bring unlimited happiness,
-   success, peace and countless beautiful moments
-   into your life.
-  </p>
-  <p>
-   May every day bring you new opportunities.
-   May your dreams come true and may you always
-   have reasons to smile.
-  </p>
+  <p>May this New Year bring unlimited happiness, success, peace and countless beautiful moments into your life.</p>
+  <p>May every day bring you new opportunities. May your dreams come true and may you always have reasons to smile.</p>
   <h2>Stay Blessed, Miss Nabila!</h2>
  </div>
  <h2>Mehmood</h2>
- <button onclick="celebrate()">Celebrate 2027 🎉</button>
+ <button onclick="show(7)">One Last Question 🤔</button>
 </section>
+
+<section class="page" id="p7">
+ <div class="stylish">One Last Question...</div>
+ <h1>Say Mehmood is a good boy.</h1>
+ <div id="teddy">🧸😭</div>
+ <p id="noMsg">No No! Please Click Yes 🥺<br>Teddy is crying...</p>
+ <div>
+  <button id="yesBtn" class="yesBtn" onclick="yesClick()">Yes, Mehmood is a good boy ✅</button>
+  <br>
+  <button id="noBtn" onclick="noClick()" onmouseover="moveNo()">No Never ❌</button>
+ </div>
+ <div id="yesMsg">
+  <div class="card">
+   <div style="font-size:80px">🧸🎉</div>
+   <h2>Yayyy! Thank You!</h2>
+   <p>You said it! Mehmood is a good boy! 😎✨</p>
+   <p>Ab Teddy bhi khush ho gaya!</p>
+   <h2>Mehmood</h2>
+  </div>
+  <button onclick="celebrate()">Celebrate 2027 🎉</button>
+ </div>
+</section>
+
+<div id="popup" onclick="closePopup()">
+ <div id="popupBox" onclick="event.stopPropagation()">
+  <div id="popupEmoji" style="font-size:70px"></div>
+  <h2 id="popupTitle"></h2>
+  <p id="popupText"></p>
+  <button onclick="closePopup()">Close ✨</button>
+ </div>
+</div>
 
 <script>
 let popped=0;
+let noCount=0;
 function show(n){
  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
  document.getElementById('p'+n).classList.add('active');
+ window.scrollTo(0,0);
 }
 function start(){
  show(2);
  let c=5;
  let el=document.getElementById('count');
- let timer=setInterval(()=>{
-  c--;
-  el.textContent=c>0?c:'2027 ✨';
-  if(c<=0)clearInterval(timer);
- },1000);
+ let timer=setInterval(()=>{c--;el.textContent=c>0?c:'2027 ✨';if(c<=0)clearInterval(timer)},1000);
 }
 function pop(el){
  if(el.dataset.done)return;
- el.dataset.done="yes";
- el.textContent="💥";
- popped++;
+ el.dataset.done="yes";el.textContent="💥";popped++;
  document.getElementById('left').textContent=(5-popped)+' balloons remaining';
- if(popped===5)
- document.getElementById('next3').style.display='inline-block';
+ if(popped===5) document.getElementById('next3').style.display='inline-block';
 }
 function message(n){
- let m=[
+ let titles=['Happiness','Blessings','Success'];
+ let emojis=['🌸','🙏','✨'];
+ let texts=[
  'May happiness follow you in every step of life. 🌸',
  'May your life be full of blessings and peace. 🙏',
  'May you achieve great success in everything you do. ✨'
  ];
- document.getElementById('cardMessage').textContent=m[n-1];
+ document.getElementById('popupEmoji').textContent=emojis[n-1];
+ document.getElementById('popupTitle').textContent=titles[n-1];
+ document.getElementById('popupText').textContent=texts[n-1];
+ document.getElementById('popup').style.display='flex';
  document.getElementById('next4').style.display='inline-block';
 }
+function closePopup(){ document.getElementById('popup').style.display='none'; }
 function openGift(){
  document.querySelector('.gift').textContent='💝';
- document.getElementById('giftMessage').innerHTML=
- '<div class="card"><h2>Surprise Miss Nabila! 🌷</h2><p>Always keep smiling, stay confident and never stop believing in your dreams. May your New Year be full of happiness and success!</p></div>';
+ document.getElementById('giftMessage').innerHTML='<div class="card"><h2>Surprise Miss Nabila! 🌷</h2><p>Always keep smiling, stay confident and never stop believing in your dreams. May your New Year be full of happiness and success!</p></div>';
  document.getElementById('next5').style.display='inline-block';
 }
+function moveNo(){
+ let btn=document.getElementById('noBtn');
+ let x=Math.random()*120-60;
+ let y=Math.random()*60-30;
+ btn.style.transform='translate('+x+'px,'+y+'px) scale('+(1 - noCount*0.1)+')';
+ noCount++;
+ if(noCount>=2){
+  document.getElementById('teddy').style.display='block';
+  document.getElementById('noMsg').style.display='block';
+ }
+ if(noCount>=5){
+  btn.style.display='none';
+  document.getElementById('noMsg').textContent='Dekha! No wala button hi bhaag gaya 😂 Ab sirf Yes bacha hai!';
+ }
+}
+function noClick(){
+ moveNo();
+ document.getElementById('teddy').style.display='block';
+ document.getElementById('noMsg').style.display='block';
+}
+function yesClick(){
+ document.getElementById('teddy').style.display='none';
+ document.getElementById('noMsg').style.display='none';
+ document.getElementById('noBtn').style.display='none';
+ document.getElementById('yesBtn').style.display='none';
+ document.getElementById('yesMsg').style.display='block';
+ celebrate();
+}
 function celebrate(){
- for(let i=0;i<50;i++){
-  let e=document.createElement('div');
-  e.className='confetti';
-  e.textContent=['🌸','🎉','✨','⭐','🎊'][Math.floor(Math.random()*5)];
-  e.style.left=Math.random()*100+'vw';
-  e.style.fontSize=(20+Math.random()*25)+'px';
-  document.body.appendChild(e);
-  setTimeout(()=>e.remove(),4000);
+ for(let i=0;i<60;i++){
+  let e=document.createElement('div');e.className='confetti';
+  e.textContent=['🌸','🎉','✨','⭐','🎊','🧸'][Math.floor(Math.random()*6)];
+  e.style.left=Math.random()*100+'vw';e.style.fontSize=(20+Math.random()*25)+'px';
+  document.body.appendChild(e);setTimeout(()=>e.remove(),4000);
  }
 }
 </script>
