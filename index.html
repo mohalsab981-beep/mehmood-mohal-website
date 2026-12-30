@@ -3,139 +3,223 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday, Sister ❤️</title>
+<title>Happy New Year 2027 - Miss Nabila</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
-:root{--red:#c9183a}
 *{box-sizing:border-box}
-body{margin:0;font-family:Poppins,sans-serif;color:#7d1830;background:radial-gradient(circle at top,#fff 0,#ffe8ef 55%,#ffd4e0 100%);min-height:100vh;overflow-x:hidden}
-button{border:0;cursor:pointer;font:inherit}
-.page{display:none;min-height:100vh;padding:28px 18px 45px;max-width:520px;margin:auto;text-align:center;position:relative}
-.page.active{display:flex;flex-direction:column;align-items:center;justify-content:center;animation:fade .7s}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-h1,.script{font-family:'Great Vibes',cursive;color:var(--red);font-weight:400}
-h1{font-size:clamp(2.8rem,11vw,4.3rem);line-height:1.1;margin:12px 0}
-h2{font-size:1.05rem;font-weight:400;margin:5px 0 22px}
-.small{font-size:.8rem;color:#9f5367}
-.panel{width:min(100%,430px);padding:28px 22px;border:1px solid #f4b8c8;border-radius:24px;background:#ffffffd9;box-shadow:0 12px 35px #b51c3c20}
-.heart{font-size:2.4rem}
-.pin-dots{display:flex;justify-content:center;gap:12px;margin:18px}
-.dot{width:12px;height:12px;border:2px solid #d84b69;border-radius:50%}
-.dot.filled{background:var(--red)}
-.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:270px;margin:20px auto}
-.key{height:54px;border-radius:50%;background:white;border:1px solid #f1b8c7;color:var(--red);font-size:1.1rem;box-shadow:0 4px 9px #9f12391a}
-.key:active,.btn:active{transform:scale(.96)}
-.btn{background:linear-gradient(135deg,#e83b5c,#b90f32);color:white;border-radius:30px;padding:13px 25px;box-shadow:0 7px 16px #bd1c3d33;font-weight:600;margin:10px}
-.music{position:fixed;z-index:5;right:14px;top:14px;border:1px solid var(--red);background:#fff;color:var(--red);border-radius:22px;padding:8px 13px;font-size:.78rem}
-.album{width:min(100%,390px);height:430px;position:relative;margin:15px auto}
-.photo{position:absolute;inset:0;border:7px solid white;border-radius:24px;box-shadow:0 8px 24px #9f123933;background:linear-gradient(145deg,#ffc4d4,#fff1f5);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo-caption{position:absolute;bottom:10px;background:#ffffffdf;padding:7px 15px;border-radius:20px;font-size:.85rem}
-.arrow{position:absolute;top:48%;width:38px;height:38px;border-radius:50%;background:white;color:var(--red);font-size:1.3rem;box-shadow:0 3px 12px #9f123944}
-.prev{left:-8px}.next{right:-8px}
-.balloons{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:25px 0}
-.balloon{width:72px;height:95px;border-radius:50% 50% 45% 45%;background:#f48da9;position:relative;box-shadow:inset -8px -5px 10px #a91d4933;animation:float 2.4s ease-in-out infinite;cursor:pointer}
-.balloon:nth-child(2n){background:#bd163b;animation-delay:.5s}.balloon:nth-child(3n){background:#ffb4c8;animation-delay:1s}
-.balloon:after{content:"";position:absolute;bottom:-7px;left:32px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:9px solid #d94c70}
-.balloon:before{content:"";position:absolute;top:90px;left:35px;height:70px;border-left:1px solid #b77a89}
-@keyframes float{50%{transform:translateY(-12px)}}
-.balloon.popped{visibility:hidden;transform:scale(1.8);transition:.2s}
-.cake{font-size:7rem;line-height:1.2;margin:15px}
-.wish{line-height:1.9;font-size:.94rem;text-align:left}
-.poem{white-space:pre-line;line-height:2;font-size:1rem;background:#fff9fb;border:1px solid #f4c3d0;border-radius:22px;padding:22px;margin:15px 0}
-.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.hearts span{position:absolute;bottom:-30px;animation:rise linear infinite;color:#ed6a8a;opacity:.5}
-@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
-.page>*{z-index:1}
-@media(max-height:700px){.album{height:340px}}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#170d35,#61245d,#e77b9c);
+ color:white;
+ text-align:center;
+ min-height:100vh;
+}
+.page{
+ display:none;
+ min-height:100vh;
+ padding:25px 18px;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ animation:fade 1s;
+}
+.page.active{display:flex}
+@keyframes fade{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+h1{font-size:32px;color:#ffd5e4}
+p{line-height:1.8}
+.card{
+ background:#ffffff18;
+ border:1px solid #ffffff55;
+ backdrop-filter:blur(10px);
+ border-radius:22px;
+ padding:25px;
+ width:100%;
+ max-width:350px;
+ margin:12px auto;
+ box-shadow:0 8px 30px #0003;
+}
+button{
+ background:#ff78a8;
+ color:white;
+ border:0;
+ border-radius:30px;
+ padding:14px 25px;
+ font-size:16px;
+ margin:12px;
+ cursor:pointer;
+}
+.emoji{font-size:75px}
+.balloon{font-size:48px;cursor:pointer;margin:10px}
+.gift{font-size:100px;cursor:pointer}
+.my-pic{
+ width:160px;
+ height:160px;
+ object-fit:cover;
+ object-position:top;
+ border-radius:50%;
+ border:4px solid #ffd5e4;
+ box-shadow:0 0 25px #ff78a8;
+ margin-bottom:10px;
+}
+.my-pic-small{
+ width:110px;
+ height:110px;
+ object-fit:cover;
+ object-position:top;
+ border-radius:50%;
+ border:3px solid white;
+ margin-bottom:5px;
+}
+.confetti{
+ position:fixed;
+ bottom:-30px;
+ animation:up 4s linear forwards;
+ pointer-events:none;
+}
+@keyframes up{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
 </style>
 </head>
 <body>
-<div class="hearts" id="hearts"></div>
-<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play Music</button>
-<section class="page active" id="pinPage">
- <div class="panel">
-  <div class="heart">❤️</div>
-  <p class="small" style="letter-spacing:4px">WELCOME TO</p>
-  <h1>My Sister's<br>Birthday</h1>
-  <p>Enter Secret Birthday PIN</p>
-  <div class="pin-dots" id="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
-  <div class="keypad">
-   <button class="key" onclick="press(1)">1</button><button class="key" onclick="press(2)">2</button><button class="key" onclick="press(3)">3</button>
-   <button class="key" onclick="press(4)">4</button><button class="key" onclick="press(5)">5</button><button class="key" onclick="press(6)">6</button>
-   <button class="key" onclick="press(7)">7</button><button class="key" onclick="press(8)">8</button><button class="key" onclick="press(9)">9</button>
-   <button class="key" onclick="clearPin()">⌫</button><button class="key" onclick="press(0)">0</button><button class="key" onclick="checkPin()">✓</button>
-  </div>
-  <p class="small" id="pinMsg">Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉</p>
+
+<section class="page active" id="p1">
+ <img src="pic.jpg" class="my-pic">
+ <div class="emoji">🎉✨🎉</div>
+ <h1>A Special Surprise!</h1>
+ <h2>Miss Nabila 🌸</h2>
+ <p>A beautiful New Year surprise is waiting for you!</p>
+ <button onclick="start()">Open Your Surprise ✨</button>
+</section>
+
+<section class="page" id="p2">
+ <div class="emoji">🎆</div>
+ <h1>Happy New Year 2027!</h1>
+ <h2 id="count">5</h2>
+ <p>A new year, new hopes and beautiful memories!</p>
+ <button onclick="show(3)">Continue 🤝</button>
+</section>
+
+<section class="page" id="p3">
+ <h1>Friendship Celebration 🎈</h1>
+ <p>Pop all five balloons!</p>
+ <div>
+ <span class="balloon" onclick="pop(this)">🎈</span>
+ <span class="balloon" onclick="pop(this)">🎈</span>
+ <span class="balloon" onclick="pop(this)">🎈</span>
+ <span class="balloon" onclick="pop(this)">🎈</span>
+ <span class="balloon" onclick="pop(this)">🎈</span>
  </div>
+ <p id="left">5 balloons remaining</p>
+ <button id="next3" style="display:none" onclick="show(4)">Next Surprise 💝</button>
 </section>
-<section class="page" id="albumPage">
- <p class="small">A LITTLE COLLECTION OF LOVE</p><h1>Beautiful Memories</h1>
- <h2>Swipe through our favourite moments 💗</h2>
- <div class="album">
-  <div class="photo" id="photo"><img src="1.jpg"><div class="photo-caption">My forever favourite person 💗</div></div>
-  <button class="arrow prev" onclick="changePhoto(-1)">‹</button><button class="arrow next" onclick="changePhoto(1)">›</button>
+
+<section class="page" id="p4">
+ <h1>Choose Your Special Card 💌</h1>
+ <div class="card" onclick="message(1)">
+  <div class="emoji">🌸</div>
+  <h2>Happiness</h2>
+  <p>Open this card</p>
  </div>
- <button class="btn" onclick="show('balloonPage')">Open Your Surprise 🎁</button>
-</section>
-<section class="page" id="balloonPage">
- <p class="small">A LITTLE GAME FOR YOU</p><h1>Pop the Balloons</h1><h2>Tap every balloon to pop it! 🎈</h2>
- <div class="balloons" id="balloons"></div>
- <p id="balloonMsg">Pop all 8 balloons to reveal your wish 💕</p>
- <button class="btn" onclick="resetBalloons()">Start Again</button>
- <button class="btn" id="balloonNext" style="display:none" onclick="show('wishPage')">Next Surprise</button>
-</section>
-<section class="page" id="wishPage">
- <div class="panel">
-  <div class="heart">🌹💗🌹</div><h1>Happy Birthday!</h1>
-  <p class="wish">Happy Birthday to my sweetest sister! 🥰<br><br>May your life always be filled with happiness, love, laughter and endless blessings. Keep smiling and shining, because you deserve all the beautiful things in this world.<br><br>You are not just my sister, you are my best friend and a precious blessing. I love you so much! ❤️</p>
-  <p class="script" style="font-size:2rem">With lots of love ❤️</p>
+ <div class="card" onclick="message(2)">
+  <div class="emoji">🤝</div>
+  <h2>Friendship</h2>
+  <p>Open this card</p>
  </div>
- <button class="btn" onclick="show('cakePage')">Let's Celebrate 🎂</button>
-</section>
-<section class="page" id="cakePage">
- <p class="small">MAKE A WISH AND BLOW THE CANDLES</p><h1>Let's Celebrate!</h1>
- <h2>Tap the button to blow out the candles ✨</h2>
- <div class="cake" id="cake">🎂</div>
- <p id="cakeMsg">Your special day deserves a thousand smiles!</p>
- <button class="btn" onclick="blowCandles()">Blow the Candles 🕯️</button>
- <button class="btn" id="poemBtn" style="display:none" onclick="show('poemPage')">Read Your Special Poetry 💌</button>
-</section>
-<section class="page" id="poemPage">
- <div class="panel">
-  <h1>This Poetry Is For You</h1>
-  <p class="small">— written from my heart —</p>
-  <div class="poem">تمہاری مسکراہٹ ہمیشہ قائم رہے ❤️
-تمہارے ہر دن میں خوشیوں کے رنگ ہوں 🌸
-خدا کرے تمہاری ہر دعا قبول ہو،
-تمہاری زندگی محبت اور سکون سے بھرپور ہو۔ 💕
-سالگرہ مبارک ہو میری پیاری بہن! 🌹</div>
+ <div class="card" onclick="message(3)">
+  <div class="emoji">✨</div>
+  <h2>Success</h2>
+  <p>Open this card</p>
  </div>
- <button class="btn" onclick="show('pinPage')">Replay Surprise ❤️</button>
+ <p id="cardMessage"></p>
+ <button id="next4" style="display:none" onclick="show(5)">Continue 🎁</button>
 </section>
+
+<section class="page" id="p5">
+ <h1>A Little Gift For You!</h1>
+ <div class="gift" onclick="openGift()">🎁</div>
+ <p>Tap the gift box!</p>
+ <div id="giftMessage"></div>
+ <button id="next5" style="display:none" onclick="show(6)">Final Surprise ✨</button>
+</section>
+
+<section class="page" id="p6">
+ <img src="pic.jpg" class="my-pic-small">
+ <div class="emoji">🌹🌸🌹</div>
+ <h1>Happy New Year 2027! 🎊</h1>
+ <div class="card">
+  <h2>Miss Nabila 🌷</h2>
+  <p>
+   May this New Year bring unlimited happiness,
+   success, peace and countless beautiful moments
+   into your life.
+  </p>
+  <p>
+   May every day bring you new opportunities.
+   May your dreams come true and may you always
+   have reasons to smile.
+  </p>
+  <h2>Stay Blessed, Miss Nabila!</h2>
+  <p>Thank you for being a wonderful friend. 🤝</p>
+ </div>
+ <h2>Mehmood</h2>
+ <button onclick="celebrate()">Celebrate 2027 🎉</button>
+</section>
+
 <script>
-const SECRET_PIN = "1610";
-const PHOTO_URL = "1.jpg";
-const photos = [
- {url:PHOTO_URL, caption:"My forever favourite person 💗"},
- {url:PHOTO_URL, caption:"Beautiful memories together 🌸"},
- {url:PHOTO_URL, caption:"Sisters by chance, friends by choice ❤️"},
- {url:PHOTO_URL, caption:"Always together 👭"}
-];
-let pin="",photoIndex=0;
-function press(n){if(pin.length>=4)return;pin+=n;updateDots();if(pin.length===4)setTimeout(checkPin,250)}
-function updateDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('filled',i<pin.length))}
-function clearPin(){pin=pin.slice(0,-1);updateDots();document.getElementById('pinMsg').innerHTML="Shhh... It's a Surprise! 🤫<br>Hint: Tumhari Birthday Date 😉"}
-function checkPin(){if(pin===SECRET_PIN){document.getElementById('pinMsg').textContent="Welcome! ❤️";show('albumPage')}else{document.getElementById('pinMsg').innerHTML="Wrong PIN! Try again 💗<br>Hint: Tumhari Birthday Date 😉";pin="";updateDots()}}
-function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
-function changePhoto(dir){photoIndex=(photoIndex+dir+photos.length)%photos.length;const p=photos[photoIndex],box=document.getElementById('photo');box.innerHTML=`<img src="${p.url}"><div class="photo-caption">${p.caption}</div>`}
 let popped=0;
-function resetBalloons(){popped=0;const area=document.getElementById('balloons');area.innerHTML='';document.getElementById('balloonMsg').textContent='Pop all 8 balloons to reveal your wish 💕';document.getElementById('balloonNext').style.display='none';for(let i=0;i<8;i++){let b=document.createElement('div');b.className='balloon';b.onclick=()=>{if(b.classList.contains('popped'))return;b.classList.add('popped');popped++;if(popped===8){document.getElementById('balloonMsg').textContent='Yay! You did it! Your birthday wish is waiting! 💖';document.getElementById('balloonNext').style.display='inline-block'}};area.appendChild(b)}}
-resetBalloons();
-function blowCandles(){document.getElementById('cake').textContent='🍰';document.getElementById('cakeMsg').textContent='Wish made! May all your dreams come true! ✨';document.getElementById('poemBtn').style.display='inline-block'}
-let musicOn=false,audioCtx,osc;
-function toggleMusic(){const btn=document.getElementById('musicBtn');if(!musicOn){try{audioCtx=new(window.AudioContext||window.webkitAudioContext)();osc=audioCtx.createOscillator();let gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=523.25;gain.gain.value=.025;osc.connect(gain);gain.connect(audioCtx.destination);osc.start();musicOn=true;btn.textContent='♫ Pause Music'}catch(e){btn.textContent='Music unavailable'}}else{if(osc)osc.stop();if(audioCtx)audioCtx.close();musicOn=false;btn.textContent='♫ Play Music'}}
-for(let i=0;i<24;i++){let s=document.createElement('span');s.textContent=Math.random()>.5?'♥':'♡';s.style.left=Math.random()*100+'%';s.style.animationDuration=(7+Math.random()*9)+'s';s.style.animationDelay=(-Math.random()*12)+'s';s.style.fontSize=(12+Math.random()*20)+'px';document.getElementById('hearts').appendChild(s)}
+function show(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+}
+function start(){
+ show(2);
+ let c=5;
+ let el=document.getElementById('count');
+ let timer=setInterval(()=>{
+  c--;
+  el.textContent=c>0?c:'2027 ✨';
+  if(c<=0)clearInterval(timer);
+ },1000);
+}
+function pop(el){
+ if(el.dataset.done)return;
+ el.dataset.done="yes";
+ el.textContent="💥";
+ popped++;
+ document.getElementById('left').textContent=(5-popped)+' balloons remaining';
+ if(popped===5)
+ document.getElementById('next3').style.display='inline-block';
+}
+function message(n){
+ let m=[
+ 'May happiness follow you in every step of life. 🌸',
+ 'True friendship makes ordinary moments special. 🤝',
+ 'May you achieve great success in everything you do. ✨'
+ ];
+ document.getElementById('cardMessage').textContent=m[n-1];
+ document.getElementById('next4').style.display='inline-block';
+}
+function openGift(){
+ document.querySelector('.gift').textContent='💝';
+ document.getElementById('giftMessage').innerHTML=
+ '<div class="card"><h2>Surprise Miss Nabila! 🌷</h2><p>Always keep smiling, stay confident and never stop believing in your dreams. May your New Year be full of happiness and success!</p></div>';
+ document.getElementById('next5').style.display='inline-block';
+}
+function celebrate(){
+ for(let i=0;i<50;i++){
+  let e=document.createElement('div');
+  e.className='confetti';
+  e.textContent=['🌸','🎉','✨','⭐','🎊'][Math.floor(Math.random()*5)];
+  e.style.left=Math.random()*100+'vw';
+  e.style.fontSize=(20+Math.random()*25)+'px';
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),4000);
+ }
+}
 </script>
 </body>
 </html>
